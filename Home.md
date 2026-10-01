@@ -1,1 +1,1 @@
-Welcome to the webdev wiki!
+Hierin de wiki leggen wij uit waar we voornamelijk mee bezig zijn geweest per sprint in grote lijnen
